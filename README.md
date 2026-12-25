@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi there, I'm Jessica-Ray-969 🍕
 
-<!--
-**Jessica-Ray-969/Jessica-Ray-969** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems programmer · Diving into Haskell
 
-Here are some ideas to get you started:
+I'm a systems programmer. Ship small, ship often.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages
+
+- Native Latvian, conversational Malay
+
+## Random fact
+
+- ⚡ I enjoy reading other people's dotfiles.
+
+## Tech I use
+
+- Python & SQL
+- Rust & WebAssembly
+- Dart
+- Go
+- Python
+- Scala
+
+## Off-screen
+
+- Big on meditation
+- Always up for a good book recommendation
+
+## Curious about
+
+- performance
+- databases
+- open source
+
+## About me
+
+- 🌱 Learning Norwegian and Croatian
+- 📍 Based in Boulder
